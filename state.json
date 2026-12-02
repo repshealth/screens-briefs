@@ -11,7 +11,7 @@
       "design": {
         "style": "clean",
         "pattern": "grid",
-        "layout": "zoom"
+        "layout": "span"
       }
     },
     "20261104175014-npdl6k": {
