@@ -20,6 +20,13 @@
         "pattern": "ribbon",
         "layout": "zoom"
       }
+    },
+    "20261217143916-5cx3mi": {
+      "design": {
+        "style": "studio",
+        "pattern": "none",
+        "layout": "classic"
+      }
     }
   }
 }
